@@ -22,6 +22,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/canopyforge-3d-pnw-old-growth-recovery.pdf`
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
