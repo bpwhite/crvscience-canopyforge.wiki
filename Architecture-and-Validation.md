@@ -13,6 +13,7 @@
 - `src/main.rs`
 - `src/models_3d.rs`
 - `src/persistence.rs`
+- `src/scorecard.rs`
 - `src/strategies.rs`
 - `src/wgpu_renderer.rs`
 
