@@ -5,6 +5,7 @@
 
 ## Source Modules (`src/`)
 - `src/agents.rs`
+- `src/allometry.rs`
 - `src/app.rs`
 - `src/camera.rs`
 - `src/ecology.rs`
